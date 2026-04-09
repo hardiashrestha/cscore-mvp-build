@@ -5,13 +5,19 @@
 
 ## Deployment Steps
 
-### 1. GitHub Pre-requisite [PENDING]
-- [ ] Check git status
-- [ ] Ensure pushed to GitHub main branch
-- Command: `git status`
+### 1. GitHub Pre-requisite [COMPLETED]
+- [x] Git initialized
+- [x] Files staged
+- [x] Initial commit (master → rename to main)
+- [x] .env.example created
+- [ ] **MANUAL:** Create GitHub repo (e.g., cscore-mvp-frontend)
+  - New repo on github.com (public)
+  - `git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git`
+  - `git branch -M main`
+  - `git push -u origin main`
 
-### 2. Environment Setup [PENDING]
-- [ ] Create .env.example with `NEXT_PUBLIC_API_URL=`
+### 2. Environment Setup [COMPLETED]
+- [x] .env.example created: NEXT_PUBLIC_API_URL placeholder
 - [ ] Note: Add real backend URL post-deploy if available
 
 ### 3. Render Deployment [PENDING]

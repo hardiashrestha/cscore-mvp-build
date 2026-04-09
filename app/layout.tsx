@@ -21,12 +21,13 @@ export const metadata: Metadata = {
     title: 'CScore - AI-Powered Carbon Credit Quality Scoring',
     description: 'Upload carbon credit PDD documents and get AI-powered quality scores with risk flags in 60 seconds',
   },
-  viewport: {
-    width: 'device-width',
-    initialScale: 1,
-    maximumScale: 5,
-    userScalable: true,
-  },
+}
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
+  userScalable: true,
 }
 
 export default function RootLayout({
